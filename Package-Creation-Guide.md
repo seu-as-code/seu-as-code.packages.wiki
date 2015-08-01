@@ -120,12 +120,12 @@ import org.codehaus.groovy.scriptom.*
 
 Scriptom.inApartment
 {
-	  def wshShell = new ActiveXObject("WScript.Shell")
+    def wshShell = new ActiveXObject("WScript.Shell")
     def shortcut = wshShell.CreateShortcut("$seuHome\\console.lnk")
     shortcut.TargetPath = "$directory\\start-console.bat"
     // shortcut.IconLocation =
     shortcut.WorkingDirectory = "$directory"
-	  shortcut.Save()
+    shortcut.Save()
 }
 ```
 
@@ -138,7 +138,7 @@ will package everything from the `"$buildDir/files"` and `"files"` directories i
 ```groovy
 task buildPackage(type: Jar, dependsOn: extractArchive) {
     baseName project.name
-	  version version
+    version version
     extension 'jar'
     destinationDir buildDir
     from "$buildDir/files"
@@ -197,7 +197,7 @@ bintray {
         desc = project.description
         licenses = ['Apache-2.0']
         labels = ['ant', 'seu-as-code', 'package']
-		    websiteUrl = project.websiteUrl
+        websiteUrl = project.websiteUrl
         issueTrackerUrl = project.issueTrackerUrl
         vcsUrl = project.scmUrl
         publicDownloadNumbers = true
