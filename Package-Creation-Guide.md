@@ -1,0 +1,1 @@
+Sometimes you may need to create SEU-as-Code package yourself. Usually, this happens when you want to install a newer version of an existing package or you need a totally new software for a current project. This page will describe the necessary steps required to create these packages.
